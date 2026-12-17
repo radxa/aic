@@ -82,6 +82,8 @@ patternProperties:
     description: AESOP Embedded Forum
   "^aic,.*":
     description: AIC Semiconductor (Shanghai) Co., Ltd.
+  "^aicsemi,.*":
+    description: AIC Semiconductor Co., Ltd.
   "^airoha,.*":
     description: Airoha
   "^al,.*":
